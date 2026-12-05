@@ -64,3 +64,16 @@ I'm not trying to look like an expert today. I'm working to become one through c
 ### 💬 A little progress every day adds up.
 
 *Thanks for stopping by my coding journey!* ⭐
+📚 My Learning Goals
+
+I am continuously improving my Java programming skills.
+
+- Strengthening Java fundamentals and OOP concepts.
+- Practicing Data Structures and Algorithms.
+- Solving coding problems regularly.
+- Learning Git and GitHub.
+- Exploring Spring Boot and backend development.
+
+🎯 My Goal
+
+To become a skilled software engineer by learning, building projects, and contributing to open-source.
